@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(141, 125, 125);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    width: 350px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px gray;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+.hidden {
+    display: none;
+}
+
+#error {
+    color: red;
+}
+
+#author {
+    color: black;
+    font-style: italic;
+    margin-top: 10px;
+}
